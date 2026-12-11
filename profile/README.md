@@ -12,6 +12,16 @@
 
 We are an open research and development community founded by Murat Delen. We turn ideas and feedback into work people can use, inspect and improve.
 
+## What is Human-Centered Computing?
+
+A shared workshop for solving real problems with the people who live with them. Computing is one tool on this table, alongside research, design and knowledge from areas such as education, agriculture and public services. Success is not just releasing software; it is showing what improved for people, and what did not.
+
+## What is a Human-Centered Transformation Architect?
+
+A person who brings together affected people and relevant experts, listens to the need, tests alternatives and measures the result. They do not label people or AI as simply good or bad. They grow contributions that help, challenge what can cause harm, and keep decisions and responsibility with people.
+
+> **People ask and decide. AI presents evidence.**
+
 ## Start here
 
 - **[NextLife](https://github.com/human-centered-computing/nextlife)** — The platform and its modules

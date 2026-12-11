@@ -12,6 +12,16 @@
 
 Em civakeke vekirî ya lêkolîn û pêşvebirinê ne ku Murat Delen damezrand. Em raman û nêrînan vediguherînin xebateke ku mirov dikarin bi kar bînin, binirxînin û baştir bikin.
 
+## Informatîka Mirov-Navendî çi ye?
+
+Atolyeyeke hevpar e ji bo çareserkirina pirsgirêkên rastîn bi kesên ku wan dijîn. Informatîk li ser vê maseyê amûrek e; lêkolîn, sêwirandin û zanîna perwerdehî, çandinî û xizmetên giştî jî li wir in. Serkeftin tenê weşandina bernameyê nîne; divê em nîşan bidin ka ji bo mirovan çi baştir bû û çi nebû.
+
+## Mîmarê Veguherîna Mirov-Navendî kî ye?
+
+Kesên ku pirsgirêk bandorê li wan dike û pisporan li hev dicivîne, guh dide hewcedariyan, vebijarkan diceribîne û encaman dipîve. Mirov an zîrekiya çêkirî bi tevahî baş an xirab nabîne. Beşdariyên bikêr xurt dike, zirarên gengaz radixe ber çavan û biryar û berpirsiyariyê di destê mirovan de dihêle.
+
+> **Mirov dipirse û biryar dide. Zîrekiya çêkirî delîlan pêşkêş dike.**
+
 ## Li vir dest pê bikin
 
 - **[NextLife](https://github.com/human-centered-computing/nextlife)** — Platform û modulên wê
