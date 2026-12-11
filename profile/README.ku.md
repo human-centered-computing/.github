@@ -2,36 +2,38 @@
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-**[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** · Windows, macOS, Linux
+**Lêkolîn û teknolojiya vekirî. Veguherîna mirov-navendî.**
 
-> Ev kurteya wergerandî ye. Ji bo hûrguliyan [çavkaniya îngilîzî](README.md) bingeh e.
+Em civakeke vekirî ya lêkolîn û pêşvebirinê ne ku Murat Delen damezrand. Em raman û nêrînan vediguherînin xebateke ku mirov dikarin bi kar bînin, binirxînin û baştir bikin.
 
-Human-Centered Computing civakeke navneteweyî ya lêkolîn û pêşvebirina çavkanîvekirî ye ku **Murat Delen** damezrand. Em lêkolîna di navbera dîsîplînan de vediguherînin bername, pergalên zîrekiya çêkirî, komên daneyan, modelên perwerdehiyê û sepanên pratîk.
+## Li vir dest pê bikin
 
-## Armanc û awayê xebatê
+- **[NextLife](https://github.com/human-centered-computing/nextlife)** — Platform û modulên wê
+- **[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** — Ceribandina sazkirinê ji bo Windows, macOS û Linux; rêber dibêje ka çi hatiye ceribandin û ji bo çi destûr pêwîst e.
+- **[NextHumanAI](https://github.com/human-centered-computing/nexthumanai)** — Kartên rolê û fermanên ji bo dabînkerên zîrekiya çêkirî
+- **[NextAgora](https://github.com/human-centered-computing/nextagora)** — Gotûbêja vekirî, lîteratûr û delîl
+- **[NextEthics](https://github.com/human-centered-computing/nextethics)** — Etîk, destûr û çavdêriya mirovan
 
-Em ji pirsgirêkên rastîn ên mirovan, saziyan û civakê dest pê dikin. Em pirsgirêkê ji çend aliyan vedikolin, çareseriyê ji bo mirovan sêwirînin, pîvan û ceribandinan diyar dikin, prototîpê di şertên rastîn de diceribînin û encaman bi hevkariya navneteweyî pêş dixin. Dema şert destûr didin, em kod û belgeyan belav dikin û encamên lêkolînê ji bo nirxandina zanistî pêşkêş dikin.
+## Ji raman an nêrînê heta sûda mirovan
 
-## Bingeh û qadên xebatê
+Raman dikare li NextAgora dest pê bike; nêrîn ji NextVoice tê. Em pirsgirêkê zelal dikin, delîl û îtîrazan nîqaş dikin û li NextRoadmap plan dikin. NextProject ji bo pêkanînê ye, NextDeveloper pêşvebirina bernameyê piştgirî dike. NextResult û NextReport bandorê tomar dikin. Mirovê destûrdar erê bike, lêkolîn dikare derbasî NextArticle bibe.
 
-Teknolojî divê biryardana mirovan, ewlekarî, rûmet û afirîneriya wan xurt bike. Em hevkariya berpirsiyar a mirov û zîrekiya çêkirî diparêzin. Ji bo berhemên saziyê lîsansa standard **GNU AGPL-3.0** ye. Vekirina kod, model û daneyan bi şertên yasayî, etîk, ewlekarî û parastina nepenîtiyê ve girêdayî ye.
+## Biryar di destê mirov de ye
 
-Qadên me zîrekiya çêkirî, Bilişim 5.0, perwerde, çandinî, siyaset, rêvebirina karesatan, bajarên jîr, xizmetên giştî, dad, tenduristî, jîngeh û veguherîna dîjîtal û sazî ne. Îngilîzî zimanê bingehîn e. Agahiyên vê rûpelê bi heşt zimanan hene.
+Mirov dipirse, zîrekiya çêkirî delîlan pêşkêş dike. NextHumanAI di karê bi destûr de alîkar e û çavkanî û nezelaliyê nîşan dide. NextEthics sînoran diyar dike; mirovê destûrdar biryar dide û NextApproval wê tomar dike. NextShield ji bo parastina daneyên kesane li sînorê saziyê tê sêwirandin.
 
-## Projeyên sereke
+## Çi hatiye ceribandin?
 
-- **RetinexTapetum:** baştirkirina wêneyên ronahiya kêm.
-- **Tapetum Sentinel:** analîza vîdyoyên dron û qadê, di serî de li ser amûra herêmî.
-- **[Politics5](https://politics5.org):** beşdarî û rêvebirina sazî ya mirov-navendî.
-- **[NextLife](https://nextlife.harran.edu.tr):** bername û veguherîna dîjîtal li Zanîngeha Harran.
-- **NextDeveloper:** fabrîqeya bernameyê ya plankirî ji bo hevkariya mirov û zîrekiya çêkirî; weşandina berheman bi erêkirina mirovan e.
+NextConfig sazkirina saziyê, NextDesign rûyê hevpar û NextMonitor rewşa xizmetan nîşan dide. Sazkirina NextID li Mac hate ceribandin. Sazkirina Windows ji destpêkê heta dawiyê, sazkirina modulan ji panelê û nûkirina otomatîk hîn nehatine piştrastkirin. Hin çavkanî taybet in; daneyên rastîn ên saziyê di ceribandinê de bi kar neynin.
 
-## Perwerde û beşdarî
+## Lêkolîn û beşdarî
 
-Armanca me du sal bingehên teorî û du sal xebata pratîk, lêkolîna sepandî û hevkariya bi pîşesaziyê re ye. Sê astên pêşveçûnê hene: bikarhênerê pratîk ê zîrekiya çêkirî ya mirov-navendî, pisporê veguherînê û mîmarê veguherînê. Berhem dikarin gotar, kod, komên daneyan, model, API, prototîp û çarçoveyên perwerdehiyê bin.
+**[RetinexTapetum](https://github.com/human-centered-computing/tapetum-framework)** · **[Tapetum Sentinel](https://github.com/human-centered-computing/tapetum-sentinel)** · **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** · **[Politics5](https://politics5.org)**
 
-Ji bo beşdarbûnê endamîtî ne şert e. Hûn dikarin kod, belge, werger, ceribandin an lêkolînê pêşkêş bikin. Pêşketina civakê ji beşdar ber bi endam, parêzvan û tîma bingehîn ve ye. [Daxwaza endamîtiyê](https://github.com/human-centered-computing/.github/issues/new?template=membership-application.yml) giştî ye; agahiyên kesane an nehênî tê de nenivîsin. Endamî destûra nivîsandinê nade.
+Projeyan binêrin, mijarekê pêşniyar bikin, mînakeke dubarekirinbar biceribînin an belgeyan baştir bikin. Ji bo beşdariyê endamîtî ne şert e û ew ji xwe destûra depoyên taybet nade.
 
-[Rêbera beşdariyê](../CONTRIBUTING.md) · [Etîk û rêvebirina AI](../AI-GOVERNANCE.md) · [Ewlekarî](../SECURITY.md)
+[CONTRIBUTING](../CONTRIBUTING.md) · [AI GOVERNANCE](../AI-GOVERNANCE.md) · [ENGINEERING STANDARDS](../ENGINEERING-STANDARDS.md) · [SECURITY](../SECURITY.md)
 
-**Damezrîner:** [Murat Delen](https://muratdelen.com), mîmarê veguherîna mirov-navendî, endezyarê kompîturê û lêkolîner.
+[Daxwaza endamîtiyê (form giştî ye; agahiyên kesane an nehênî nenivîsin)](https://github.com/human-centered-computing/.github/issues/new?template=membership-application.yml)
+
+**Damezrîner:** [Murat Delen](https://muratdelen.com)
