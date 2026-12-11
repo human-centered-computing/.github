@@ -1,0 +1,39 @@
+# Human-Centered Computing
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+**Investigación y tecnología abiertas. Transformación centrada en las personas.**
+
+Somos una comunidad abierta de investigación y desarrollo fundada por Murat Delen. Convertimos ideas y opiniones en trabajo que las personas pueden usar, revisar y mejorar.
+
+## Empiece aquí
+
+- **[NextLife](https://github.com/human-centered-computing/nextlife)** — La plataforma y sus módulos
+- **[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** — Instalación piloto para Windows, macOS y Linux; la guía indica qué se ha probado y cuáles son los requisitos de acceso.
+- **[NextHumanAI](https://github.com/human-centered-computing/nexthumanai)** — Tarjetas de rol y comandos para proveedores de IA
+- **[NextAgora](https://github.com/human-centered-computing/nextagora)** — Debate abierto, literatura y evidencia
+- **[NextEthics](https://github.com/human-centered-computing/nextethics)** — Ética, permisos y supervisión humana
+
+## De la idea o la opinión al beneficio humano
+
+Las ideas pueden empezar en NextAgora y las opiniones llegan por NextVoice. Aclaramos el problema, debatimos la evidencia y las objeciones abiertas y planificamos en NextRoadmap. NextProject apoya la ejecución y NextDeveloper el desarrollo de software. NextResult y NextReport documentan el impacto. La investigación puede pasar a NextArticle con aprobación humana autorizada.
+
+## La decisión sigue siendo humana
+
+Las personas preguntan; la IA aporta evidencia. NextHumanAI ayuda en tareas autorizadas y muestra fuentes e incertidumbres. NextEthics define los límites; una persona autorizada decide y NextApproval registra la decisión. NextShield está diseñado para proteger los datos personales al utilizar proveedores externos.
+
+## Qué se ha probado y qué queda pendiente
+
+NextConfig conserva la configuración institucional, NextDesign ofrece la interfaz común y NextMonitor muestra el estado de los servicios. Probamos una instalación limpia de NextID en un Mac. Todavía no se han verificado la instalación completa en Windows, la instalación de módulos desde el panel ni las actualizaciones automáticas. Algunas fuentes son privadas; no use datos institucionales reales en el piloto.
+
+## Investigación y colaboración
+
+**[RetinexTapetum](https://github.com/human-centered-computing/tapetum-framework)** · **[Tapetum Sentinel](https://github.com/human-centered-computing/tapetum-sentinel)** · **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** · **[Politics5](https://politics5.org)**
+
+Explore proyectos, proponga un tema, pruebe un ejemplo reproducible o mejore la documentación. No hace falta ser miembro para contribuir; la membresía no da acceso automático a repositorios privados.
+
+[CONTRIBUTING](../CONTRIBUTING.md) · [AI GOVERNANCE](../AI-GOVERNANCE.md) · [ENGINEERING STANDARDS](../ENGINEERING-STANDARDS.md) · [SECURITY](../SECURITY.md)
+
+[Solicitar membresía (formulario público; no incluya información personal ni confidencial)](https://github.com/human-centered-computing/.github/issues/new?template=membership-application.yml)
+
+**Fundador:** [Murat Delen](https://muratdelen.com)

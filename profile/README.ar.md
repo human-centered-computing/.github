@@ -1,28 +1,39 @@
 # Human-Centered Computing
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-> هذه خلاصة مترجمة قيد المراجعة وليست ترجمة كاملة. يرجع إلى [المصدر الإنجليزي](README.md) للتفاصيل ومعايير القبول.
+**بحث وتقنية مفتوحان. تحول محوره الإنسان.**
 
-Human-Centered Computing مجتمع دولي للبحث والتطوير مفتوح المصدر أسسه Murat Delen. يربط المعرفة الأكاديمية بالحياة اليومية بالبحث المتعدد التخصصات والتعاون المسؤول بين الإنسان والذكاء الاصطناعي والعلم المفتوح ومبادئ Industry 5.0. دورة العمل: مشكلة واقعية وتحليل وتصميم تحول بشري وتجارب قابلة للقياس وبرمجيات ونماذج واختبار واقعي ونشر مفتوح مسموح ومراجعة علمية وتطوير دولي. الأولوية للكرامة والسلامة والقرار البشري. المجالات: الذكاء الاصطناعي البشري وComputing/Education/Agriculture/Politics 5.0 والكوارث والمدن والخدمات العامة والقانون والصحة والاستدامة والتحول المؤسسي. مشاريع بارزة: RetinexTapetum وTapetum Sentinel المخطط وPolitics5 وNextLife بجامعة حران وNextDeveloper. التعليم يجمع المعرفة والهندسة والبحث والأخلاق والتعاون. الإنجليزية مرجعية، والتركية والألمانية والعربية مدعومة واللغات الإضافية محفوظة. AGPL-3.0 افتراضي للأعمال الأصلية مع تراخيص الأصل؛ لا نشر دون الشروط القانونية والأخلاقية والخصوصية والأمن. المساهمات في البحث والشفرة والتصميم والاختبار والترجمة والتوثيق؛ العضوية والصلاحيات والموافقة والمساهمة أمور مستقلة.
+نحن مجتمع مفتوح للبحث والتطوير أسسه مراد ديلن. نحول الأفكار والملاحظات إلى أعمال قابلة للاستخدام والمراجعة والتحسين.
 
-## روابط المصدر
+## ابدأ هنا
 
-- [![Website](https://img.shields.io/badge/Website-muratdelen.com-blue)
-- [![Politics5](https://img.shields.io/badge/Initiative-Politics5-purple)
-- [![NextLife](https://img.shields.io/badge/Project-NextLife-green)
-- [![Language](https://img.shields.io/badge/Default%20Language-English-blue)
-- [![Open Source](https://img.shields.io/badge/Principle-Open%20Source-orange)
-- [politics5.org](https://politics5.org)
-- [nextlife.harran.edu.tr](https://nextlife.harran.edu.tr)
-- [AI governance](../AI-GOVERNANCE.md)
-- [engineering standards](../ENGINEERING-STANDARDS.md)
-- [security policy](../SECURITY.md)
-- [contribution standards](../CONTRIBUTION-STANDARDS.md)
-- [organization policies](../POLICIES.md#10-multilingual-and-universal-design)
-- [Apply for Organization Membership](https://github.com/human-centered-computing/.github/issues/new?template=membership-application.yml)
-- [Contribution Guide](../CONTRIBUTING.md)
-- [Personal Website](https://muratdelen.com)
-- [GitHub Profile](https://github.com/muratdelen)
-- [Politics5](https://politics5.org)
-- [NextLife](https://nextlife.harran.edu.tr)
+- **[NextLife](https://github.com/human-centered-computing/nextlife)** — المنصة ووحداتها
+- **[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** — تثبيت تجريبي على Windows وmacOS وLinux؛ يوضح الدليل ما تم اختباره وما يتطلب إذن وصول.
+- **[NextHumanAI](https://github.com/human-centered-computing/nexthumanai)** — بطاقات الأدوار والأوامر للعمل مع مزودي الذكاء الاصطناعي
+- **[NextAgora](https://github.com/human-centered-computing/nextagora)** — نقاش مفتوح وأدبيات وأدلة
+- **[NextEthics](https://github.com/human-centered-computing/nextethics)** — الأخلاقيات والصلاحيات والإشراف البشري
+
+## من الفكرة أو الملاحظة إلى أثر ملموس للناس
+
+قد تبدأ الفكرة في NextAgora، وتصل الملاحظات عبر NextVoice. نحدد المشكلة ونناقش الأدلة والاعتراضات المفتوحة ونخطط في NextRoadmap. يدعم NextProject التنفيذ وNextDeveloper تطوير البرمجيات. يوثق NextResult وNextReport الأثر. وقد ينتقل البحث إلى NextArticle بعد موافقة إنسان مخوّل.
+
+## القرار بيد الإنسان
+
+الإنسان يسأل والذكاء الاصطناعي يقدم الأدلة. يدعم NextHumanAI المهام المصرح بها ويبيّن المصادر وما لم يُتحقق منه. يحدد NextEthics الحدود، ويقرر الإنسان المخوّل، ويسجل NextApproval القرار. صُمم NextShield لحماية البيانات الشخصية عند استخدام مزود خارجي.
+
+## ما اختُبر وما لم يُتحقق منه
+
+يحتفظ NextConfig بإعدادات المؤسسة، ويوفر NextDesign الواجهة المشتركة، ويعرض NextMonitor حالة الخدمات. اختُبر التثبيت النظيف لـ NextID على جهاز Mac. لم يُتحقق بعد من تثبيت Windows الشامل أو تثبيت الوحدات من الواجهة أو التحديث التلقائي. بعض المصادر خاصة؛ لا تُدخل بيانات مؤسسية حقيقية في التجربة.
+
+## البحث والمساهمة
+
+**[RetinexTapetum](https://github.com/human-centered-computing/tapetum-framework)** · **[Tapetum Sentinel](https://github.com/human-centered-computing/tapetum-sentinel)** · **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** · **[Politics5](https://politics5.org)**
+
+تعرّف على المشاريع، واقترح مسألة، واختبر مثالًا قابلًا للتكرار أو حسّن الوثائق. العضوية ليست شرطًا للمساهمة ولا تمنح تلقائيًا الوصول إلى المستودعات الخاصة.
+
+[CONTRIBUTING](../CONTRIBUTING.md) · [AI GOVERNANCE](../AI-GOVERNANCE.md) · [ENGINEERING STANDARDS](../ENGINEERING-STANDARDS.md) · [SECURITY](../SECURITY.md)
+
+[طلب العضوية (النموذج علني؛ لا تكتب بيانات شخصية أو سرية)](https://github.com/human-centered-computing/.github/issues/new?template=membership-application.yml)
+
+**المؤسس:** [Murat Delen](https://muratdelen.com)

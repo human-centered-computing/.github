@@ -1,28 +1,39 @@
 # Human-Centered Computing
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-> Diese Zusammenfassung ist ein noch zu prüfender Übersetzungsentwurf, keine vollständige Übersetzung. Maßgeblich für Details und Abnahmekriterien ist die [englische Quelle](README.md).
+**Offene Forschung und Technologie. Menschenzentrierte Transformation.**
 
-Human-Centered Computing ist eine von Murat Delen gegründete internationale Open-Source-Forschungs- und Entwicklungsgemeinschaft. Sie verbindet Wissenschaft und Alltag durch interdisziplinäre Forschung, verantwortliche Mensch-KI-Zusammenarbeit, offene Wissenschaft und Industry 5.0. Lebenszyklus: reales Problem, Analyse, menschenzentrierter Entwurf, messbare Experimente, Software/Prototypen, praktische Prüfung, erlaubte offene Veröffentlichung, wissenschaftliche Begutachtung und internationale Verbesserung. Würde, Sicherheit und menschliche Entscheidungsbefugnis stehen im Zentrum. Domänen: menschenzentrierte KI, Computing/Education/Agriculture/Politics 5.0, Katastrophen, Smart Cities, öffentliche Dienste, Recht, Gesundheit, Nachhaltigkeit, institutionelle Transformation. Leitprojekte: RetinexTapetum, geplante Videoanalyse Tapetum Sentinel, Politics5, NextLife an der Harran-Universität, NextDeveloper. Bildung verbindet Domänenwissen, Engineering, Forschung, Ethik und Zusammenarbeit. Englisch maßgeblich; Türkisch, Deutsch, Arabisch unterstützt, weitere Sprachen erhalten. AGPL-3.0 standardmäßig für Eigenentwicklungen; Upstream-Lizenzen bleiben. Publikation nur bei rechtlicher, ethischer, Datenschutz- und Sicherheitsfreigabe; Beiträge umfassen Forschung, Code, Design, Test, Übersetzung und Dokumentation. Mitgliedschaft, Berechtigung, Freigabe und Beiträge sind getrennt.
+Wir sind eine von Murat Delen gegründete offene Forschungs- und Entwicklungsgemeinschaft. Wir machen Ideen und Rückmeldungen nutzbar, überprüfbar und weiterentwickelbar.
 
-## Verweise aus dem Original
+## Hier beginnen
 
-- [![Website](https://img.shields.io/badge/Website-muratdelen.com-blue)
-- [![Politics5](https://img.shields.io/badge/Initiative-Politics5-purple)
-- [![NextLife](https://img.shields.io/badge/Project-NextLife-green)
-- [![Language](https://img.shields.io/badge/Default%20Language-English-blue)
-- [![Open Source](https://img.shields.io/badge/Principle-Open%20Source-orange)
-- [politics5.org](https://politics5.org)
-- [nextlife.harran.edu.tr](https://nextlife.harran.edu.tr)
-- [AI governance](../AI-GOVERNANCE.md)
-- [engineering standards](../ENGINEERING-STANDARDS.md)
-- [security policy](../SECURITY.md)
-- [contribution standards](../CONTRIBUTION-STANDARDS.md)
-- [organization policies](../POLICIES.md#10-multilingual-and-universal-design)
-- [Apply for Organization Membership](https://github.com/human-centered-computing/.github/issues/new?template=membership-application.yml)
-- [Contribution Guide](../CONTRIBUTING.md)
-- [Personal Website](https://muratdelen.com)
-- [GitHub Profile](https://github.com/muratdelen)
-- [Politics5](https://politics5.org)
-- [NextLife](https://nextlife.harran.edu.tr)
+- **[NextLife](https://github.com/human-centered-computing/nextlife)** — Plattform und Module
+- **[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** — Installationspilot für Windows, macOS und Linux; der Leitfaden nennt geprüfte Schritte und Zugriffsanforderungen.
+- **[NextHumanAI](https://github.com/human-centered-computing/nexthumanai)** — Rollenkarten und Befehle für KI-Anbieter
+- **[NextAgora](https://github.com/human-centered-computing/nextagora)** — Offene Diskussion, Fachliteratur und Belege
+- **[NextEthics](https://github.com/human-centered-computing/nextethics)** — Ethik, Berechtigungen und menschliche Aufsicht
+
+## Von der Idee oder Rückmeldung zum Nutzen für Menschen
+
+Ideen können in NextAgora beginnen; Rückmeldungen kommen über NextVoice. Wir klären das Problem, diskutieren Belege und offene Einwände und planen in NextRoadmap. NextProject koordiniert die Umsetzung, NextDeveloper unterstützt die Softwareentwicklung. NextResult und NextReport dokumentieren die Wirkung. Nach menschlicher Freigabe kann Forschung an NextArticle übergeben werden.
+
+## Der Mensch behält die Entscheidung
+
+Der Mensch fragt, KI liefert Belege. NextHumanAI unterstützt autorisierte Aufgaben und zeigt Quellen und Unsicherheiten. NextEthics setzt Grenzen; befugte Menschen entscheiden, NextApproval protokolliert. NextShield soll bei externen Anbietern personenbezogene Daten an der Organisationsgrenze schützen.
+
+## Erprobt und noch offen
+
+NextConfig verwaltet die Einrichtung je Institution, NextDesign die gemeinsame Oberfläche, NextMonitor zeigt den Zustand der Dienste. Eine frische NextID-Installation wurde auf einem Mac geprüft. Windows-Gesamtinstallation, Modulinstallation aus der Oberfläche und automatische Updates sind nicht verifiziert. Einige Quellen sind privat; im Pilot keine echten Institutionsdaten eingeben.
+
+## Forschung und Mitarbeit
+
+**[RetinexTapetum](https://github.com/human-centered-computing/tapetum-framework)** · **[Tapetum Sentinel](https://github.com/human-centered-computing/tapetum-sentinel)** · **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** · **[Politics5](https://politics5.org)**
+
+Forschungsprojekte ansehen, Themen vorschlagen, ein reproduzierbares Beispiel testen oder Dokumentation verbessern. Mitarbeit ist ohne Mitgliedschaft möglich; diese gewährt keinen automatischen Zugriff auf private Repositorien.
+
+[CONTRIBUTING](../CONTRIBUTING.md) · [AI GOVERNANCE](../AI-GOVERNANCE.md) · [ENGINEERING STANDARDS](../ENGINEERING-STANDARDS.md) · [SECURITY](../SECURITY.md)
+
+[Mitgliedschaft beantragen (öffentlich, keine persönlichen oder vertraulichen Informationen)](https://github.com/human-centered-computing/.github/issues/new?template=membership-application.yml)
+
+**Gegründet von:** [Murat Delen](https://muratdelen.com)

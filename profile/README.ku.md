@@ -1,0 +1,39 @@
+# Human-Centered Computing
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+**Lêkolîn û teknolojiya vekirî. Veguherîna mirov-navendî.**
+
+Em civakeke vekirî ya lêkolîn û pêşvebirinê ne ku Murat Delen damezrand. Em raman û nêrînan vediguherînin xebateke ku mirov dikarin bi kar bînin, binirxînin û baştir bikin.
+
+## Li vir dest pê bikin
+
+- **[NextLife](https://github.com/human-centered-computing/nextlife)** — Platform û modulên wê
+- **[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** — Ceribandina sazkirinê ji bo Windows, macOS û Linux; rêber dibêje ka çi hatiye ceribandin û ji bo çi destûr pêwîst e.
+- **[NextHumanAI](https://github.com/human-centered-computing/nexthumanai)** — Kartên rolê û fermanên ji bo dabînkerên zîrekiya çêkirî
+- **[NextAgora](https://github.com/human-centered-computing/nextagora)** — Gotûbêja vekirî, lîteratûr û delîl
+- **[NextEthics](https://github.com/human-centered-computing/nextethics)** — Etîk, destûr û çavdêriya mirovan
+
+## Ji raman an nêrînê heta sûda mirovan
+
+Raman dikare li NextAgora dest pê bike; nêrîn ji NextVoice tê. Em pirsgirêkê zelal dikin, delîl û îtîrazan nîqaş dikin û li NextRoadmap plan dikin. NextProject ji bo pêkanînê ye, NextDeveloper pêşvebirina bernameyê piştgirî dike. NextResult û NextReport bandorê tomar dikin. Mirovê destûrdar erê bike, lêkolîn dikare derbasî NextArticle bibe.
+
+## Biryar di destê mirov de ye
+
+Mirov dipirse, zîrekiya çêkirî delîlan pêşkêş dike. NextHumanAI di karê bi destûr de alîkar e û çavkanî û nezelaliyê nîşan dide. NextEthics sînoran diyar dike; mirovê destûrdar biryar dide û NextApproval wê tomar dike. NextShield ji bo parastina daneyên kesane li sînorê saziyê tê sêwirandin.
+
+## Çi hatiye ceribandin?
+
+NextConfig sazkirina saziyê, NextDesign rûyê hevpar û NextMonitor rewşa xizmetan nîşan dide. Sazkirina NextID li Mac hate ceribandin. Sazkirina Windows ji destpêkê heta dawiyê, sazkirina modulan ji panelê û nûkirina otomatîk hîn nehatine piştrastkirin. Hin çavkanî taybet in; daneyên rastîn ên saziyê di ceribandinê de bi kar neynin.
+
+## Lêkolîn û beşdarî
+
+**[RetinexTapetum](https://github.com/human-centered-computing/tapetum-framework)** · **[Tapetum Sentinel](https://github.com/human-centered-computing/tapetum-sentinel)** · **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** · **[Politics5](https://politics5.org)**
+
+Projeyan binêrin, mijarekê pêşniyar bikin, mînakeke dubarekirinbar biceribînin an belgeyan baştir bikin. Ji bo beşdariyê endamîtî ne şert e û ew ji xwe destûra depoyên taybet nade.
+
+[CONTRIBUTING](../CONTRIBUTING.md) · [AI GOVERNANCE](../AI-GOVERNANCE.md) · [ENGINEERING STANDARDS](../ENGINEERING-STANDARDS.md) · [SECURITY](../SECURITY.md)
+
+[Daxwaza endamîtiyê (form giştî ye; agahiyên kesane an nehênî nenivîsin)](https://github.com/human-centered-computing/.github/issues/new?template=membership-application.yml)
+
+**Damezrîner:** [Murat Delen](https://muratdelen.com)

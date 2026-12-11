@@ -1,0 +1,39 @@
+# Human-Centered Computing
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+**開かれた研究と技術。人間中心の変革。**
+
+Murat Delen が設立したオープンな研究開発コミュニティです。アイデアと意見を、使い、検証し、改善できる成果にします。
+
+## ここから始める
+
+- **[NextLife](https://github.com/human-centered-computing/nextlife)** — プラットフォームとモジュール
+- **[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** — Windows・macOS・Linux 向けのインストール試行。検証済みの範囲とアクセス要件を案内します。
+- **[NextHumanAI](https://github.com/human-centered-computing/nexthumanai)** — AI プロバイダー向けのロールカードとコマンド
+- **[NextAgora](https://github.com/human-centered-computing/nextagora)** — 公開討論、学術文献、証拠
+- **[NextEthics](https://github.com/human-centered-computing/nextethics)** — 倫理、権限、人による監督
+
+## アイデアや意見から人にとっての利益へ
+
+アイデアは NextAgora、意見は NextVoice が起点になります。課題を明確にし、証拠と残された異議を議論し、NextRoadmap で計画します。NextProject が実施を、NextDeveloper がソフトウェア開発を支援し、NextResult と NextReport が影響を記録します。権限を持つ人の承認後、研究を NextArticle に引き継げます。
+
+## 判断は人が担う
+
+人が問い、AI が証拠を提示します。NextHumanAI は許可された作業を支援し、出典と不確実性を示します。NextEthics が境界を定め、権限を持つ人が判断し、NextApproval が記録します。NextShield は外部プロバイダー利用時に組織境界で個人データを守るための設計です。
+
+## 検証済みと未検証
+
+NextConfig は組織の設定、NextDesign は共通の画面、NextMonitor はサービスの稼働状態を扱います。NextID は Mac で新規インストールを検証しました。Windows の全体インストール、画面からのモジュールのインストール、自動更新は未検証です。非公開のソースもあるため、試行に実データを入力しないでください。
+
+## 研究への参加
+
+**[RetinexTapetum](https://github.com/human-centered-computing/tapetum-framework)** · **[Tapetum Sentinel](https://github.com/human-centered-computing/tapetum-sentinel)** · **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** · **[Politics5](https://politics5.org)**
+
+研究プロジェクトを見て、課題を提案し、再現可能な例を試し、文書を改善できます。貢献にメンバー資格は不要で、資格だけで非公開リポジトリにアクセスできるわけではありません。
+
+[CONTRIBUTING](../CONTRIBUTING.md) · [AI GOVERNANCE](../AI-GOVERNANCE.md) · [ENGINEERING STANDARDS](../ENGINEERING-STANDARDS.md) · [SECURITY](../SECURITY.md)
+
+[メンバー申請（公開フォーム。個人情報や機密情報は記入しないでください）](https://github.com/human-centered-computing/.github/issues/new?template=membership-application.yml)
+
+**創設者:** [Murat Delen](https://muratdelen.com)
