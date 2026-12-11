@@ -1,6 +1,12 @@
-# Human-Centered Computing
-
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+# NextLife
+
+[![غلاف NextLife: معًا من أجل الإنسان في عصر الذكاء الاصطناعي](https://raw.githubusercontent.com/human-centered-computing/nextlife/83366da2b730fe514fc4a2fc539c78af2a923a91/docs/images/cover-ar.webp)](https://github.com/human-centered-computing/nextlife)
+
+**[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** · Windows, macOS, Linux
+
+## Human-Centered Computing
 
 **بحث وتقنية مفتوحان. تحول محوره الإنسان.**
 
@@ -9,7 +15,6 @@
 ## ابدأ هنا
 
 - **[NextLife](https://github.com/human-centered-computing/nextlife)** — المنصة ووحداتها
-- **[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** — تثبيت تجريبي على Windows وmacOS وLinux؛ يوضح الدليل ما تم اختباره وما يتطلب إذن وصول.
 - **[NextHumanAI](https://github.com/human-centered-computing/nexthumanai)** — بطاقات الأدوار والأوامر للعمل مع مزودي الذكاء الاصطناعي
 - **[NextAgora](https://github.com/human-centered-computing/nextagora)** — نقاش مفتوح وأدبيات وأدلة
 - **[NextEthics](https://github.com/human-centered-computing/nextethics)** — الأخلاقيات والصلاحيات والإشراف البشري

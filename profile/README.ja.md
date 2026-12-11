@@ -1,6 +1,12 @@
-# Human-Centered Computing
-
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+# NextLife
+
+[![NextLife の表紙：AI 時代に人のために、ともに](https://raw.githubusercontent.com/human-centered-computing/nextlife/83366da2b730fe514fc4a2fc539c78af2a923a91/docs/images/cover-ja.webp)](https://github.com/human-centered-computing/nextlife)
+
+**[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** · Windows, macOS, Linux
+
+## Human-Centered Computing
 
 **開かれた研究と技術。人間中心の変革。**
 
@@ -9,7 +15,6 @@ Murat Delen が設立したオープンな研究開発コミュニティです�
 ## ここから始める
 
 - **[NextLife](https://github.com/human-centered-computing/nextlife)** — プラットフォームとモジュール
-- **[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** — Windows・macOS・Linux 向けのインストール試行。検証済みの範囲とアクセス要件を案内します。
 - **[NextHumanAI](https://github.com/human-centered-computing/nexthumanai)** — AI プロバイダー向けのロールカードとコマンド
 - **[NextAgora](https://github.com/human-centered-computing/nextagora)** — 公開討論、学術文献、証拠
 - **[NextEthics](https://github.com/human-centered-computing/nextethics)** — 倫理、権限、人による監督

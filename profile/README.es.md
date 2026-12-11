@@ -1,6 +1,12 @@
-# Human-Centered Computing
-
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+# NextLife
+
+[![Portada de NextLife: juntos por las personas en la era de la IA](https://raw.githubusercontent.com/human-centered-computing/nextlife/83366da2b730fe514fc4a2fc539c78af2a923a91/docs/images/cover-es.webp)](https://github.com/human-centered-computing/nextlife)
+
+**[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** · Windows, macOS, Linux
+
+## Human-Centered Computing
 
 **Investigación y tecnología abiertas. Transformación centrada en las personas.**
 
@@ -9,7 +15,6 @@ Somos una comunidad abierta de investigación y desarrollo fundada por Murat Del
 ## Empiece aquí
 
 - **[NextLife](https://github.com/human-centered-computing/nextlife)** — La plataforma y sus módulos
-- **[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** — Instalación piloto para Windows, macOS y Linux; la guía indica qué se ha probado y cuáles son los requisitos de acceso.
 - **[NextHumanAI](https://github.com/human-centered-computing/nexthumanai)** — Tarjetas de rol y comandos para proveedores de IA
 - **[NextAgora](https://github.com/human-centered-computing/nextagora)** — Debate abierto, literatura y evidencia
 - **[NextEthics](https://github.com/human-centered-computing/nextethics)** — Ética, permisos y supervisión humana

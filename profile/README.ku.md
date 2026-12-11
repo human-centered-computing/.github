@@ -1,6 +1,12 @@
-# Human-Centered Computing
-
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+# NextLife
+
+[![Bergê NextLife: bi hev re ji bo mirovan di serdema zîrekiya çêkirî de](https://raw.githubusercontent.com/human-centered-computing/nextlife/83366da2b730fe514fc4a2fc539c78af2a923a91/docs/images/cover-ku.webp)](https://github.com/human-centered-computing/nextlife)
+
+**[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** · Windows, macOS, Linux
+
+## Human-Centered Computing
 
 **Lêkolîn û teknolojiya vekirî. Veguherîna mirov-navendî.**
 
@@ -9,7 +15,6 @@ Em civakeke vekirî ya lêkolîn û pêşvebirinê ne ku Murat Delen damezrand. 
 ## Li vir dest pê bikin
 
 - **[NextLife](https://github.com/human-centered-computing/nextlife)** — Platform û modulên wê
-- **[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** — Ceribandina sazkirinê ji bo Windows, macOS û Linux; rêber dibêje ka çi hatiye ceribandin û ji bo çi destûr pêwîst e.
 - **[NextHumanAI](https://github.com/human-centered-computing/nexthumanai)** — Kartên rolê û fermanên ji bo dabînkerên zîrekiya çêkirî
 - **[NextAgora](https://github.com/human-centered-computing/nextagora)** — Gotûbêja vekirî, lîteratûr û delîl
 - **[NextEthics](https://github.com/human-centered-computing/nextethics)** — Etîk, destûr û çavdêriya mirovan
