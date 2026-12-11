@@ -13,6 +13,9 @@ Our work is based on human-centered transformation, responsible human–AI colla
 [![Website](https://img.shields.io/badge/Website-muratdelen.com-blue)](https://muratdelen.com)
 [![Politics5](https://img.shields.io/badge/Initiative-Politics5-purple)](https://politics5.org)
 [![NextLife](https://img.shields.io/badge/Project-NextLife-green)](https://nextlife.harran.edu.tr)
+
+**[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** · Windows, macOS, Linux
+
 [![Language](https://img.shields.io/badge/Default%20Language-English-blue)](#language-policy)
 [![Open Source](https://img.shields.io/badge/Principle-Open%20Source-orange)](#open-by-principle)
 
