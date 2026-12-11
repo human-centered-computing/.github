@@ -1,6 +1,8 @@
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-# Human-Centered Computing
+# Menschenzentrierte Informatik
+
+## Architekt für menschenzentrierte Transformation
 
 ![Das Human-Centered-Computing-Team am Arbeitstisch, NextLife auf dem Entwurfsplan](assets/human-centered-computing-nextlife.webp)
 

@@ -1,6 +1,8 @@
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-# Human-Centered Computing
+# 人間中心コンピューティング
+
+## 人間中心の変革アーキテクト
 
 ![作業台を囲む Human-Centered Computing の人々と、図面に描かれた NextLife](assets/human-centered-computing-nextlife.webp)
 

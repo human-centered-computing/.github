@@ -1,6 +1,8 @@
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-# Human-Centered Computing
+# 以人为本的计算
+
+## 以人为本的转型架构师
 
 ![Human-Centered Computing 社区围坐工作台，图纸上绘有 NextLife](assets/human-centered-computing-nextlife.webp)
 
