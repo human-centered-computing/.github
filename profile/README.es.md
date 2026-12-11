@@ -1,12 +1,10 @@
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-# NextLife
+# Human-Centered Computing
 
-[![Portada de NextLife: juntos por las personas en la era de la IA](https://raw.githubusercontent.com/human-centered-computing/nextlife/83366da2b730fe514fc4a2fc539c78af2a923a91/docs/images/cover-es.webp)](https://github.com/human-centered-computing/nextlife)
+![Comunidad Human-Centered Computing en una mesa de trabajo y NextLife sobre el plano](assets/human-centered-computing-nextlife.webp)
 
-**[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** · Windows, macOS, Linux
-
-## Human-Centered Computing
+**[NextLife](https://github.com/human-centered-computing/nextlife)** · **[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** · Windows, macOS, Linux
 
 **Investigación y tecnología abiertas. Transformación centrada en las personas.**
 
