@@ -2,36 +2,38 @@
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-**[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** · Windows, macOS, Linux
+**開かれた研究と技術。人間中心の変革。**
 
-> このページは翻訳要約です。詳細は[英語の原文](README.md)をご覧ください。
+Murat Delen が設立したオープンな研究開発コミュニティです。アイデアと意見を、使い、検証し、改善できる成果にします。
 
-Human-Centered Computing は、**Murat Delen** が設立した国際的なオープンソース研究開発コミュニティです。分野横断的な研究を、動作するソフトウェア、AI システム、データセット、教育モデル、実用的なアプリケーションに結びつけます。
+## ここから始める
 
-## 使命と進め方
+- **[NextLife](https://github.com/human-centered-computing/nextlife)** — プラットフォームとモジュール
+- **[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** — Windows・macOS・Linux 向けのインストール試行。検証済みの範囲とアクセス要件を案内します。
+- **[NextHumanAI](https://github.com/human-centered-computing/nexthumanai)** — AI プロバイダー向けのロールカードとコマンド
+- **[NextAgora](https://github.com/human-centered-computing/nextagora)** — 公開討論、学術文献、証拠
+- **[NextEthics](https://github.com/human-centered-computing/nextethics)** — 倫理、権限、人による監督
 
-学術研究と日常生活の間をつなぎます。人や組織、社会が直面する課題を出発点に、分野横断とインダストリー 5.0 の視点から調査し、人間中心の解決策を設計します。測定可能な実験と実環境での検証を行い、条件が整えばコードと文書を公開し、査読や国際協力を通じて改善します。
+## アイデアや意見から人にとっての利益へ
 
-## 原則と活動分野
+アイデアは NextAgora、意見は NextVoice が起点になります。課題を明確にし、証拠と残された異議を議論し、NextRoadmap で計画します。NextProject が実施を、NextDeveloper がソフトウェア開発を支援し、NextResult と NextReport が影響を記録します。権限を持つ人の承認後、研究を NextArticle に引き継げます。
 
-技術は人の判断力、創造性、安全、尊厳、主体性を支えるべきです。人と AI の責任ある協働を重視します。法令、倫理、プライバシー、安全性、ライセンスの条件を満たす場合、コード、データ、モデル、評価手法を公開します。組織が開発するソフトウェアの標準ライセンスは **GNU AGPL-3.0** です。英語が基準言語で、このプロフィールは八言語で提供します。
+## 判断は人が担う
 
-対象分野は人間中心 AI、コンピューティング 5.0、教育、農業、政治、防災、スマートシティ、公共サービス、法、健康、環境、デジタル変革、組織変革です。
+人が問い、AI が証拠を提示します。NextHumanAI は許可された作業を支援し、出典と不確実性を示します。NextEthics が境界を定め、権限を持つ人が判断し、NextApproval が記録します。NextShield は外部プロバイダー利用時に組織境界で個人データを守るための設計です。
 
-## 主なプロジェクト
+## 検証済みと未検証
 
-- **RetinexTapetum:** 暗所画像を改善する、軽量で生物に着想を得た Retinex フレームワーク。
-- **Tapetum Sentinel:** ドローン映像や現場映像を扱う、ローカル優先の AI プラットフォーム。
-- **[Politics5](https://politics5.org):** インダストリー 5.0 時代の参加とガバナンスを探る取り組み。
-- **[NextLife](https://nextlife.harran.edu.tr):** ハラン大学のソフトウェアとデジタル変革の取り組み。
-- **NextDeveloper:** 計画中のオープンソースの人間・AI 協働型ソフトウェア開発基盤。独立レビューと人の承認を重視します。
+NextConfig は組織の設定、NextDesign は共通の画面、NextMonitor はサービスの稼働状態を扱います。NextID は Mac で新規インストールを検証しました。Windows の全体インストール、画面からのモジュールのインストール、自動更新は未検証です。非公開のソースもあるため、試行に実データを入力しないでください。
 
-## 教育、成果、参加
+## 研究への参加
 
-二年の理論・分野横断学習と、二年の実践・応用研究・産学連携からなる教育を構想しています。能力段階は、人間中心 AI の実践者、変革の専門家、変革アーキテクトです。成果には論文、ソフトウェア、モデル、データ、評価手順、Docker アプリケーション、API、試作、教育の枠組みなどがあります。
+**[RetinexTapetum](https://github.com/human-centered-computing/tapetum-framework)** · **[Tapetum Sentinel](https://github.com/human-centered-computing/tapetum-sentinel)** · **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** · **[Politics5](https://politics5.org)**
 
-メンバーでなくても、コード、文書、翻訳、実験、レビューで貢献できます。継続的な貢献に応じて、メンバー、メンテナー、コアチームへと役割が広がります。[メンバー申請](https://github.com/human-centered-computing/.github/issues/new?template=membership-application.yml)は公開されるため、個人情報や機密情報を書かないでください。メンバーであっても非公開リポジトリのアクセス権や書き込み権限は自動で付与されません。
+研究プロジェクトを見て、課題を提案し、再現可能な例を試し、文書を改善できます。貢献にメンバー資格は不要で、資格だけで非公開リポジトリにアクセスできるわけではありません。
 
-[貢献ガイド](../CONTRIBUTING.md) · [AI ガバナンス](../AI-GOVERNANCE.md) · [セキュリティ](../SECURITY.md)
+[CONTRIBUTING](../CONTRIBUTING.md) · [AI GOVERNANCE](../AI-GOVERNANCE.md) · [ENGINEERING STANDARDS](../ENGINEERING-STANDARDS.md) · [SECURITY](../SECURITY.md)
 
-**創設者:** [Murat Delen](https://muratdelen.com)。人間中心の変革アーキテクト、コンピューターエンジニア、ソフトウェア開発者、研究者。
+[メンバー申請（公開フォーム。個人情報や機密情報は記入しないでください）](https://github.com/human-centered-computing/.github/issues/new?template=membership-application.yml)
+
+**創設者:** [Murat Delen](https://muratdelen.com)
