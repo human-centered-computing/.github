@@ -1,6 +1,8 @@
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-# Human-Centered Computing
+# Informatîka Mirov-Navendî
+
+## Mîmarê Veguherîna Mirov-Navendî
 
 ![Civaka Human-Centered Computing li dora maseya xebatê û NextLife li ser nexşeyê](assets/human-centered-computing-nextlife.webp)
 

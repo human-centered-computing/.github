@@ -2,6 +2,8 @@
 
 # Human-Centered Computing
 
+## Human-Centered Transformation Architect
+
 ![Human-Centered Computing team around a real worktable, with NextLife drawn on the plan](assets/human-centered-computing-nextlife.webp)
 
 **[NextLife](https://github.com/human-centered-computing/nextlife)** · **[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** · Windows, macOS, Linux
