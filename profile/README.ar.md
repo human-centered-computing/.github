@@ -1,6 +1,10 @@
 # Human-Centered Computing
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+يتوفر ملف تعريف المؤسسة هذا على GitHub بثماني لغات عبر محدد اللغة أعلاه.
+
+**[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** · Windows, macOS, Linux
 
 > هذه خلاصة مترجمة قيد المراجعة وليست ترجمة كاملة. يرجع إلى [المصدر الإنجليزي](README.md) للتفاصيل ومعايير القبول.
 
