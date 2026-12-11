@@ -12,6 +12,16 @@
 
 Somos una comunidad abierta de investigación y desarrollo fundada por Murat Delen. Convertimos ideas y opiniones en trabajo que las personas pueden usar, revisar y mejorar.
 
+## ¿Qué es la informática centrada en las personas?
+
+Un taller compartido para resolver problemas reales con quienes los viven. La informática es una herramienta de esa mesa, junto con la investigación, el diseño y saberes de la educación, la agricultura o los servicios públicos. El éxito no es solo publicar software: es demostrar qué mejoró para las personas y qué no.
+
+## ¿Qué hace un arquitecto de transformación centrada en las personas?
+
+Reúne a las personas afectadas y a los expertos pertinentes, escucha, prueba alternativas y mide el resultado. No clasifica a las personas ni a la IA como buenas o malas en bloque. Refuerza las aportaciones útiles y cuestiona lo que pueda causar daño. Las personas conservan la decisión y la responsabilidad.
+
+> **Las personas preguntan y deciden. La IA presenta evidencia.**
+
 ## Empiece aquí
 
 - **[NextLife](https://github.com/human-centered-computing/nextlife)** — La plataforma y sus módulos

@@ -12,6 +12,16 @@
 
 Wir sind eine von Murat Delen gegründete offene Forschungs- und Entwicklungsgemeinschaft. Wir machen Ideen und Rückmeldungen nutzbar, überprüfbar und weiterentwickelbar.
 
+## Was ist menschenzentrierte Informatik?
+
+Eine gemeinsame Werkstatt, die reale Probleme mit den betroffenen Menschen löst. Informatik ist hier ein Werkzeug neben Forschung, Gestaltung und Fachwissen etwa aus Bildung, Landwirtschaft und öffentlichen Diensten. Erfolg heißt nicht nur, Software zu veröffentlichen, sondern zu zeigen, was sich für Menschen verbessert hat und was nicht.
+
+## Was macht ein Architekt für menschenzentrierte Transformation?
+
+Er bringt betroffene Menschen und Fachleute zusammen, hört zu, erprobt Alternativen und misst die Wirkung. Menschen und KI werden nicht pauschal als gut oder schlecht eingeordnet. Hilfreiche Beiträge werden gestärkt, mögliche Schäden hinterfragt. Entscheidung und Verantwortung bleiben beim Menschen.
+
+> **Menschen fragen und entscheiden. KI legt Belege vor.**
+
 ## Hier beginnen
 
 - **[NextLife](https://github.com/human-centered-computing/nextlife)** — Plattform und Module

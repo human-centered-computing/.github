@@ -12,6 +12,16 @@
 
 Murat Delen’in kurduğu açık araştırma ve geliştirme topluluğuyuz. Fikirleri ve geri bildirimleri insanların kullanabildiği, denetleyebildiği ve geliştirebildiği çalışmalara dönüştürüyoruz.
 
+## İnsan Merkezli Bilişim nedir?
+
+İnsanların yaşadığı sorunları onlarla birlikte çözmek için kurduğumuz ortak atölye. Bilişim bu masadaki araçlardan biri; araştırma, tasarım ve eğitim, tarım, kamu hizmetleri gibi alanların bilgisi de burada buluşur. Başarı yalnızca yazılım çıkarmak değil, insanların hayatında neyin iyileştiğini ve neyin iyileşmediğini gösterebilmektir.
+
+## İnsan Merkezli Dönüşüm Mimarı nedir?
+
+Sorunu yaşayan insanlarla ilgili uzmanları aynı masaya getirir; ihtiyacı dinler, seçenekleri birlikte sınar ve sonucu ölçer. İnsanları ya da yapay zekâyı toptan iyi veya kötü diye ayırmaz. Fayda sağlayan katkıyı büyütür, zarar doğurabilecek olana itiraz eder. Kararı ve sorumluluğu insanda tutar.
+
+> **İnsan sorar ve karar verir. Yapay zekâ kanıt sunar.**
+
 ## Buradan başla
 
 - **[NextLife](https://github.com/human-centered-computing/nextlife)** — Platform ve modülleri
