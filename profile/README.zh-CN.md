@@ -1,6 +1,12 @@
-# Human-Centered Computing
-
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+# NextLife
+
+[![NextLife 封面：在人工智能时代携手为人](https://raw.githubusercontent.com/human-centered-computing/nextlife/83366da2b730fe514fc4a2fc539c78af2a923a91/docs/images/cover-zh.webp)](https://github.com/human-centered-computing/nextlife)
+
+**[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** · Windows, macOS, Linux
+
+## Human-Centered Computing
 
 **开放研究与技术，以人为本的转型。**
 
@@ -9,7 +15,6 @@
 ## 从这里开始
 
 - **[NextLife](https://github.com/human-centered-computing/nextlife)** — 平台及其模块
-- **[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** — Windows、macOS 和 Linux 安装试点；指南说明测试范围和访问要求。
 - **[NextHumanAI](https://github.com/human-centered-computing/nexthumanai)** — 面向 AI 服务提供商的角色卡和命令
 - **[NextAgora](https://github.com/human-centered-computing/nextagora)** — 开放讨论、学术文献与证据
 - **[NextEthics](https://github.com/human-centered-computing/nextethics)** — 伦理、权限与人工监督

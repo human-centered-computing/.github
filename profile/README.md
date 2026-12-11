@@ -1,6 +1,12 @@
-# Human-Centered Computing
-
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+# NextLife
+
+[![NextLife cover: together for people in the age of AI](https://raw.githubusercontent.com/human-centered-computing/nextlife/83366da2b730fe514fc4a2fc539c78af2a923a91/docs/images/cover-en.webp)](https://github.com/human-centered-computing/nextlife)
+
+**[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** · Windows, macOS, Linux
+
+## Human-Centered Computing
 
 **Open research and technology. Human-centered transformation.**
 
@@ -9,7 +15,6 @@ We are an open research and development community founded by Murat Delen. We tur
 ## Start here
 
 - **[NextLife](https://github.com/human-centered-computing/nextlife)** — The platform and its modules
-- **[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** — Installation pilot for Windows, macOS and Linux; the guide states what has been tested and which sources require access.
 - **[NextHumanAI](https://github.com/human-centered-computing/nexthumanai)** — Role cards and commands for working with AI providers
 - **[NextAgora](https://github.com/human-centered-computing/nextagora)** — Open discussion, literature and evidence
 - **[NextEthics](https://github.com/human-centered-computing/nextethics)** — Ethics, permissions and human oversight
