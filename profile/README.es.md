@@ -2,36 +2,38 @@
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-**[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** · Windows, macOS, Linux
+**Investigación y tecnología abiertas. Transformación centrada en las personas.**
 
-> Resumen traducido. Para los detalles, consulte la [versión canónica en inglés](README.md).
+Somos una comunidad abierta de investigación y desarrollo fundada por Murat Delen. Convertimos ideas y opiniones en trabajo que las personas pueden usar, revisar y mejorar.
 
-Human-Centered Computing es una comunidad internacional de investigación y desarrollo de código abierto fundada por **Murat Delen**. Convertimos la investigación interdisciplinaria en software, sistemas de IA, conjuntos de datos, modelos educativos y aplicaciones prácticas.
+## Empiece aquí
 
-## Misión y método
+- **[NextLife](https://github.com/human-centered-computing/nextlife)** — La plataforma y sus módulos
+- **[NextLife Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md)** — Instalación piloto para Windows, macOS y Linux; la guía indica qué se ha probado y cuáles son los requisitos de acceso.
+- **[NextHumanAI](https://github.com/human-centered-computing/nexthumanai)** — Tarjetas de rol y comandos para proveedores de IA
+- **[NextAgora](https://github.com/human-centered-computing/nextagora)** — Debate abierto, literatura y evidencia
+- **[NextEthics](https://github.com/human-centered-computing/nextethics)** — Ética, permisos y supervisión humana
 
-Acercamos la investigación académica a la vida cotidiana. Partimos de problemas reales, los estudiamos con un enfoque interdisciplinario y de Industria 5.0, diseñamos soluciones centradas en las personas, formulamos experimentos medibles y validamos prototipos en entornos prácticos. Publicamos código y documentación cuando corresponde, sometemos resultados a revisión académica y mejoramos los proyectos mediante la colaboración internacional.
+## De la idea o la opinión al beneficio humano
 
-## Principios y ámbitos
+Las ideas pueden empezar en NextAgora y las opiniones llegan por NextVoice. Aclaramos el problema, debatimos la evidencia y las objeciones abiertas y planificamos en NextRoadmap. NextProject apoya la ejecución y NextDeveloper el desarrollo de software. NextResult y NextReport documentan el impacto. La investigación puede pasar a NextArticle con aprobación humana autorizada.
 
-La tecnología debe reforzar el criterio, la creatividad, la seguridad, la dignidad y la autonomía humanas. Priorizamos la colaboración responsable entre personas e IA. Publicamos código, modelos, datos y métodos cuando lo permiten la ética, la privacidad, la seguridad, la legislación y las licencias. **GNU AGPL-3.0** es la licencia predeterminada del software desarrollado por la organización. El inglés es la lengua canónica; este perfil se ofrece en ocho idiomas.
+## La decisión sigue siendo humana
 
-Trabajamos en IA centrada en las personas, informática 5.0, educación, agricultura, política, gestión de desastres, ciudades inteligentes, servicios públicos, derecho, salud, sostenibilidad y transformación digital e institucional.
+Las personas preguntan; la IA aporta evidencia. NextHumanAI ayuda en tareas autorizadas y muestra fuentes e incertidumbres. NextEthics define los límites; una persona autorizada decide y NextApproval registra la decisión. NextShield está diseñado para proteger los datos personales al utilizar proveedores externos.
 
-## Proyectos destacados
+## Qué se ha probado y qué queda pendiente
 
-- **RetinexTapetum:** mejora de imágenes con poca luz con un marco Retinex ligero y bioinspirado.
-- **Tapetum Sentinel:** plataforma de IA con procesamiento local prioritario para vídeo de drones y de campo.
-- **[Politics5](https://politics5.org):** participación y gobernanza para la Industria 5.0.
-- **[NextLife](https://nextlife.harran.edu.tr):** software y transformación digital en la Universidad de Harran.
-- **NextDeveloper:** fábrica de software abierta en planificación para la colaboración humano–IA, con revisión independiente y publicaciones aprobadas por personas.
+NextConfig conserva la configuración institucional, NextDesign ofrece la interfaz común y NextMonitor muestra el estado de los servicios. Probamos una instalación limpia de NextID en un Mac. Todavía no se han verificado la instalación completa en Windows, la instalación de módulos desde el panel ni las actualizaciones automáticas. Algunas fuentes son privadas; no use datos institucionales reales en el piloto.
 
-## Educación, resultados y comunidad
+## Investigación y colaboración
 
-Proponemos dos años de fundamentos teóricos e interdisciplinarios y dos de formación práctica, investigación aplicada y colaboración con la industria. Distinguimos tres niveles: profesional de IA centrada en las personas, especialista en transformación y arquitecto de transformación. Los proyectos pueden producir artículos, código, modelos, datos, protocolos, contenedores Docker, API, prototipos y marcos educativos.
+**[RetinexTapetum](https://github.com/human-centered-computing/tapetum-framework)** · **[Tapetum Sentinel](https://github.com/human-centered-computing/tapetum-sentinel)** · **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** · **[Politics5](https://politics5.org)**
 
-No es necesario ser miembro para contribuir con código, documentación, traducciones, experimentos o revisión. La participación puede avanzar a miembro, responsable de mantenimiento y equipo principal. La [solicitud de membresía](https://github.com/human-centered-computing/.github/issues/new?template=membership-application.yml) es pública: no incluya información personal ni confidencial. Ser miembro no concede automáticamente acceso privado ni permisos de escritura.
+Explore proyectos, proponga un tema, pruebe un ejemplo reproducible o mejore la documentación. No hace falta ser miembro para contribuir; la membresía no da acceso automático a repositorios privados.
 
-[Guía de contribución](../CONTRIBUTING.md) · [Gobernanza de IA](../AI-GOVERNANCE.md) · [Seguridad](../SECURITY.md)
+[CONTRIBUTING](../CONTRIBUTING.md) · [AI GOVERNANCE](../AI-GOVERNANCE.md) · [ENGINEERING STANDARDS](../ENGINEERING-STANDARDS.md) · [SECURITY](../SECURITY.md)
 
-**Fundador:** [Murat Delen](https://muratdelen.com), arquitecto de transformación centrada en las personas, ingeniero informático, desarrollador e investigador.
+[Solicitar membresía (formulario público; no incluya información personal ni confidencial)](https://github.com/human-centered-computing/.github/issues/new?template=membership-application.yml)
+
+**Fundador:** [Murat Delen](https://muratdelen.com)
