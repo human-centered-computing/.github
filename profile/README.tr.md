@@ -4,7 +4,7 @@
 
 ## İnsan Merkezli Dönüşüm Mimarı
 
-![Gerçek çalışma masasında Human-Centered Computing topluluğu ve kâğıtta çizilen NextLife](assets/human-centered-computing-nextlife.webp)
+![Gerçek çalışma masasında Human-Centered Computing topluluğu ve kâğıtta çizilen NextLife](assets/hcc-cover-tr.webp)
 
 **[NextLife](https://github.com/human-centered-computing/nextlife)** · **[NextLife Setup](https://human-centered-computing.github.io/NextSetup/)** · Windows, macOS, Linux
 
