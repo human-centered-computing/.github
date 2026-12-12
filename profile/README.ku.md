@@ -4,7 +4,7 @@
 
 ## Mîmarê Veguherîna Mirov-Navendî
 
-![Civaka Human-Centered Computing li dora maseya xebatê û NextLife li ser nexşeyê](assets/human-centered-computing-nextlife.webp)
+![Civaka Human-Centered Computing li dora maseya xebatê û NextLife li ser nexşeyê](assets/hcc-cover-ku.webp)
 
 **[NextLife](https://github.com/human-centered-computing/nextlife)** · **[NextLife Setup](https://human-centered-computing.github.io/NextSetup/)** · Windows, macOS, Linux
 

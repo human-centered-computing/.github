@@ -4,7 +4,7 @@
 
 ## Architekt für menschenzentrierte Transformation
 
-![Das Human-Centered-Computing-Team am Arbeitstisch, NextLife auf dem Entwurfsplan](assets/human-centered-computing-nextlife.webp)
+![Das Human-Centered-Computing-Team am Arbeitstisch, NextLife auf dem Entwurfsplan](assets/hcc-cover-de.webp)
 
 **[NextLife](https://github.com/human-centered-computing/nextlife)** · **[NextLife Setup](https://human-centered-computing.github.io/NextSetup/)** · Windows, macOS, Linux
 

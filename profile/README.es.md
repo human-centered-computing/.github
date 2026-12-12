@@ -4,7 +4,7 @@
 
 ## Arquitecto de transformación centrada en las personas
 
-![Comunidad Human-Centered Computing en una mesa de trabajo y NextLife sobre el plano](assets/human-centered-computing-nextlife.webp)
+![Comunidad Human-Centered Computing en una mesa de trabajo y NextLife sobre el plano](assets/hcc-cover-es.webp)
 
 **[NextLife](https://github.com/human-centered-computing/nextlife)** · **[NextLife Setup](https://human-centered-computing.github.io/NextSetup/)** · Windows, macOS, Linux
 

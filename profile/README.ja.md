@@ -4,7 +4,7 @@
 
 ## 人間中心の変革アーキテクト
 
-![作業台を囲む Human-Centered Computing の人々と、図面に描かれた NextLife](assets/human-centered-computing-nextlife.webp)
+![作業台を囲む Human-Centered Computing の人々と、図面に描かれた NextLife](assets/hcc-cover-ja.webp)
 
 **[NextLife](https://github.com/human-centered-computing/nextlife)** · **[NextLife Setup](https://human-centered-computing.github.io/NextSetup/)** · Windows, macOS, Linux
 
