@@ -41,6 +41,16 @@ The human asks; AI presents evidence. NextHumanAI helps with an authorized task 
 
 NextConfig holds institution-specific setup. NextDesign is the shared interface, and NextMonitor shows service health. Clean NextID provisioning was tested on a Mac; Windows end-to-end installation, panel-driven module installation and automatic updates are not yet verified. Some sources are private. Do not enter real institutional data into the pilot.
 
+## Three centers and a shared memory
+
+Human-Centered Computing does not live in a single brain, processor or repository. People bring lived experience and judgment. AI systems bring computational power to compare options, examine evidence and raise objections. GitHub provides a shared, versioned record of how contributions and decisions connect. The history is not a mind of its own; it lets others retrace a decision, question it and improve it.
+
+- **Light Center:** What could we build or change to help people?
+- **Dark Center:** What are we overlooking? Who could be harmed, and what evidence would change our minds?
+- **Human Center:** What actually helps people? People affected by the decision should have a voice, and humans remain responsible for the decision.
+
+The book changes, and so do its readers. New contributors bring experiences and objections we did not have. The record changes when an idea is revised; people develop judgment through the work; an AI can use the revised record without automatically retraining its underlying model. A practical test is whether a new contributor can recover why a decision was made, and whether a person can make the next comparable decision more independently.
+
 ## Research and contribution
 
 **[RetinexTapetum](https://github.com/human-centered-computing/tapetum-framework)** · **[Tapetum Sentinel](https://github.com/human-centered-computing/tapetum-sentinel)** · **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** · **[Politics5](https://politics5.org)**

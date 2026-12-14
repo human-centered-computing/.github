@@ -41,6 +41,16 @@ Bir fikir NextAgora’da başlayabilir; geri bildirim NextVoice’dan gelir. Sor
 
 NextConfig kurum kurulumunu tutar. NextDesign ortak arayüzdür; NextMonitor servis sağlığını gösterir. Temiz NextID kurulumu Mac’te sınandı. Windows’ta uçtan uca kurulum, panelden modül kurulumu ve otomatik güncelleme henüz doğrulanmadı. Bazı kaynaklar özeldir. Pilotta gerçek kurum verisi kullanmayın.
 
+## Üç merkez ve ortak hafıza
+
+İnsan Merkezli Bilişim tek bir beyinde, işlemcide ya da depoda yaşamaz. İnsanlar yaşadıkları deneyimleri ve kendi yargılarını getirir. Yapay zekâ işlem gücüyle seçenekleri karşılaştırır, kanıtları inceler ve itirazlar üretir. GitHub ise katkıların ve kararların nasıl bağlandığını sürümleriyle saklar. Bu kayıt kendi başına düşünmez; başka birinin bir kararın izini sürmesine, onu sorgulamasına ve geliştirmesine imkân verir.
+
+- **Aydınlık Merkez:** İnsanlara fayda sağlamak için neyi kurabilir veya değiştirebiliriz?
+- **Karanlık Merkez:** Neyi gözden kaçırıyoruz? Kim zarar görebilir, hangi kanıt fikrimizi değiştirir?
+- **İnsan Merkezi:** Bu değişim kime, ne fayda sağlıyor? Karardan etkilenenler söz sahibi olur; kararın sorumluluğu insanda kalır.
+
+Hem kitap değişir hem okuyanlar. Yeni katılanlar bizim görmediğimiz deneyimleri ve itirazları getirir. Fikir gözden geçirildikçe kayıt, çalışma ilerledikçe insanların yargısı değişir. Yapay zekâ güncellenen kaydı kullanabilir; bu, temel modelin kendiliğinden yeniden eğitildiği anlamına gelmez. Ölçümüz şu: Yeni gelen biri neden o karara vardığımızı anlayabiliyor mu? Bir insan sonraki benzer kararı daha bağımsız verebiliyor mu?
+
 ## Araştır ve katkı ver
 
 **[RetinexTapetum](https://github.com/human-centered-computing/tapetum-framework)** · **[Tapetum Sentinel](https://github.com/human-centered-computing/tapetum-sentinel)** · **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** · **[Politics5](https://politics5.org)**

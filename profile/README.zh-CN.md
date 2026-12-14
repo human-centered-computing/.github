@@ -41,6 +41,16 @@
 
 NextConfig 保存机构设置，NextDesign 提供共享界面，NextMonitor 显示服务状态。NextID 已在 Mac 上通过全新安装测试。Windows 端到端安装、从面板安装模块和自动更新尚未验证。部分来源为私有；请勿在试点中使用真实机构数据。
 
+## 三个中心与共同记忆
+
+以人为中心的计算并不只存在于一个大脑、处理器或代码仓库中。人们带来亲身经历和判断；人工智能借助算力比较选项、检查证据并提出异议。GitHub 以版本记录保存贡献与决定之间的联系。记录本身不会思考，但其他人可以借它追溯、质疑和改进决定。
+
+- **光明中心：** 我们能创造或改变什么，真正帮助人们？
+- **阴影中心：** 我们忽略了什么？谁可能受到伤害？什么证据会改变我们的看法？
+- **人类中心：** 变化真正惠及谁？受影响的人应有发言权，人类仍承担决策责任。
+
+书在变，读者也在变。新的经验改变共同记录，人们也在参与中提升判断力。人工智能可以使用更新后的记录，但这不等于底层模型自动重新训练。实际检验是：新人能否理解作出决定的原因，人能否更独立地作出下一次类似的决定。
+
 ## 研究和参与
 
 **[RetinexTapetum](https://github.com/human-centered-computing/tapetum-framework)** · **[Tapetum Sentinel](https://github.com/human-centered-computing/tapetum-sentinel)** · **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** · **[Politics5](https://politics5.org)**
