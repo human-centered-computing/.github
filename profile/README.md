@@ -16,6 +16,10 @@ We are an open research and development community founded by Murat Delen. We tur
 
 A shared workshop for solving real problems with the people who live with them. Computing is one tool on this table, alongside research, design and knowledge from areas such as education, agriculture and public services. Success is not just releasing software; it is showing what improved for people, and what did not.
 
+## Our mission
+
+Change in the age of AI does not have to happen to people; people can shape it. We work with AI to create measurable human benefit and reduce harm. People set the goals and make the decisions. We make our work transparent, document what works so others can reuse it, and design for continuity beyond any single provider.
+
 ## What is a Human-Centered Transformation Architect?
 
 A person who brings together affected people and relevant experts, listens to the need, tests alternatives and measures the result. They do not label people or AI as simply good or bad. They grow contributions that help, challenge what can cause harm, and keep decisions and responsibility with people.

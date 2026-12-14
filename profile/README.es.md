@@ -16,6 +16,10 @@ Somos una comunidad abierta de investigación y desarrollo fundada por Murat Del
 
 Un taller compartido para resolver problemas reales con quienes los viven. La informática es una herramienta de esa mesa, junto con la investigación, el diseño y saberes de la educación, la agricultura o los servicios públicos. El éxito no es solo publicar software: es demostrar qué mejoró para las personas y qué no.
 
+## Nuestra misión
+
+El cambio en la era de la IA no tiene por qué imponerse a las personas: ellas pueden darle forma. Trabajamos con la IA para generar beneficios medibles para las personas y reducir los daños. Las personas fijan los objetivos y toman las decisiones. Trabajamos con transparencia, documentamos lo que funciona para que otros puedan reutilizarlo y diseñamos para que el trabajo pueda continuar sin depender de un solo proveedor.
+
 ## ¿Qué hace un arquitecto de transformación centrada en las personas?
 
 Reúne a las personas afectadas y a los expertos pertinentes, escucha, prueba alternativas y mide el resultado. No clasifica a las personas ni a la IA como buenas o malas en bloque. Refuerza las aportaciones útiles y cuestiona lo que pueda causar daño. Las personas conservan la decisión y la responsabilidad.

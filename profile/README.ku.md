@@ -16,6 +16,10 @@ Em civakeke vekirî ya lêkolîn û pêşvebirinê ne ku Murat Delen damezrand. 
 
 Atolyeyeke hevpar e ji bo çareserkirina pirsgirêkên rastîn bi kesên ku wan dijîn. Informatîk li ser vê maseyê amûrek e; lêkolîn, sêwirandin û zanîna perwerdehî, çandinî û xizmetên giştî jî li wir in. Serkeftin tenê weşandina bernameyê nîne; divê em nîşan bidin ka ji bo mirovan çi baştir bû û çi nebû.
 
+## Armanca me
+
+Di serdema zîrekiya çêkirî de, mirov dikarin arasteya guhertinê diyar bikin. Em bi zîrekiya çêkirî re dixebitin da ku ji bo mirovan sûdeke pîvanbar çêbikin û zirarê kêm bikin. Mirov armancan diyar dikin û biryaran didin. Em bi zelalî dixebitin û tiştên ku dixebitin belge dikin da ku kesên din wan ji nû ve bi kar bînin û kar bi yek dabînkerî ve girêdayî nemîne.
+
 ## Mîmarê Veguherîna Mirov-Navendî kî ye?
 
 Kesên ku pirsgirêk bandorê li wan dike û pisporan li hev dicivîne, guh dide hewcedariyan, vebijarkan diceribîne û encaman dipîve. Mirov an zîrekiya çêkirî bi tevahî baş an xirab nabîne. Beşdariyên bikêr xurt dike, zirarên gengaz radixe ber çavan û biryar û berpirsiyariyê di destê mirovan de dihêle.

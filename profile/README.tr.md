@@ -16,6 +16,10 @@ Murat Delen’in kurduğu açık araştırma ve geliştirme topluluğuyuz. Fikir
 
 İnsanların yaşadığı sorunları onlarla birlikte çözmek için kurduğumuz ortak atölye. Bilişim bu masadaki araçlardan biri; araştırma, tasarım ve eğitim, tarım, kamu hizmetleri gibi alanların bilgisi de burada buluşur. Başarı yalnızca yazılım çıkarmak değil, insanların hayatında neyin iyileştiğini ve neyin iyileşmediğini gösterebilmektir.
 
+## Amacımız
+
+Yapay zekâ çağındaki değişim insanlara dayatılmak zorunda değil; insanlar ona yön verebilir. Ölçülebilir insan faydası yaratmak ve zararı azaltmak için yapay zekâyla birlikte çalışıyoruz. Hedefleri insanlar belirler ve kararları insanlar verir. Yaptığımız işi görünür kılıyor, işe yarayanı başkalarının da kullanabilmesi için belgeliyor ve çalışmanın tek bir sağlayıcıya bağlı kalmadan sürmesini gözetiyoruz.
+
 ## İnsan Merkezli Dönüşüm Mimarı nedir?
 
 Sorunu yaşayan insanlarla ilgili uzmanları aynı masaya getirir; ihtiyacı dinler, seçenekleri birlikte sınar ve sonucu ölçer. İnsanları ya da yapay zekâyı toptan iyi veya kötü diye ayırmaz. Fayda sağlayan katkıyı büyütür, zarar doğurabilecek olana itiraz eder. Kararı ve sorumluluğu insanda tutar.

@@ -16,6 +16,10 @@ Wir sind eine von Murat Delen gegründete offene Forschungs- und Entwicklungsgem
 
 Eine gemeinsame Werkstatt, die reale Probleme mit den betroffenen Menschen löst. Informatik ist hier ein Werkzeug neben Forschung, Gestaltung und Fachwissen etwa aus Bildung, Landwirtschaft und öffentlichen Diensten. Erfolg heißt nicht nur, Software zu veröffentlichen, sondern zu zeigen, was sich für Menschen verbessert hat und was nicht.
 
+## Unsere Mission
+
+Menschen können den Wandel im KI-Zeitalter bewusst gestalten. Gemeinsam mit KI wollen wir einen messbaren Nutzen für Menschen schaffen und Schaden verringern. Menschen setzen die Ziele und treffen die Entscheidungen. Wir arbeiten transparent, dokumentieren Bewährtes für die Wiederverwendung und gestalten unsere Arbeit so, dass sie unabhängig von einzelnen Anbietern fortgeführt werden kann.
+
 ## Was macht ein Architekt für menschenzentrierte Transformation?
 
 Er bringt betroffene Menschen und Fachleute zusammen, hört zu, erprobt Alternativen und misst die Wirkung. Menschen und KI werden nicht pauschal als gut oder schlecht eingeordnet. Hilfreiche Beiträge werden gestärkt, mögliche Schäden hinterfragt. Entscheidung und Verantwortung bleiben beim Menschen.
