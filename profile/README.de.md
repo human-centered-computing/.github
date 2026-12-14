@@ -41,6 +41,18 @@ Der Mensch fragt, KI liefert Belege. NextHumanAI unterstützt autorisierte Aufga
 
 NextConfig verwaltet die Einrichtung je Institution, NextDesign die gemeinsame Oberfläche, NextMonitor zeigt den Zustand der Dienste. Eine frische NextID-Installation wurde auf einem Mac geprüft. Windows-Gesamtinstallation, Modulinstallation aus der Oberfläche und automatische Updates sind nicht verifiziert. Einige Quellen sind privat; im Pilot keine echten Institutionsdaten eingeben.
 
+## Drei Zentren und ein gemeinsames Gedächtnis
+
+Menschenzentrierte Informatik steckt nicht in einem einzigen Gehirn, Prozessor oder Repository. Menschen bringen Erfahrungen und Urteilsvermögen ein. KI-Systeme nutzen Rechenleistung, um Möglichkeiten zu vergleichen, Belege zu prüfen und Einwände aufzuzeigen. GitHub hält fest, wie Beiträge und Entscheidungen zusammenhängen und sich ändern. Das Archiv denkt nicht selbst; es macht Entscheidungen nachvollziehbar und anfechtbar.
+
+- **Lichtzentrum:** Was können wir verändern, um Menschen zu helfen?
+- **Dunkelzentrum:** Was übersehen wir? Wer könnte Schaden nehmen? Welche Belege würden unsere Meinung ändern?
+- **Menschenzentrum:** Wem nützt die Änderung tatsächlich? Betroffene sollen mitreden; Menschen tragen die Verantwortung.
+
+Das Buch und seine Leser verändern sich. Der gemeinsame Stand wandelt sich mit neuen Erfahrungen; Menschen schärfen ihr Urteil. Eine KI kann den aktualisierten Stand nutzen, ohne automatisch neu trainiert zu werden. Der Test: Kann jemand neu verstehen, warum eine Entscheidung fiel, und die nächste vergleichbare Entscheidung selbstständiger treffen?
+
+**[Das Buch Human-Centered Universe lesen](https://human-centered-computing.github.io/human-centered-universe/)**
+
 ## Forschung und Mitarbeit
 
 **[RetinexTapetum](https://github.com/human-centered-computing/tapetum-framework)** · **[Tapetum Sentinel](https://github.com/human-centered-computing/tapetum-sentinel)** · **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** · **[Politics5](https://politics5.org)**

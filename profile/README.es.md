@@ -41,6 +41,18 @@ Las personas preguntan; la IA aporta evidencia. NextHumanAI ayuda en tareas auto
 
 NextConfig conserva la configuración institucional, NextDesign ofrece la interfaz común y NextMonitor muestra el estado de los servicios. Probamos una instalación limpia de NextID en un Mac. Todavía no se han verificado la instalación completa en Windows, la instalación de módulos desde el panel ni las actualizaciones automáticas. Algunas fuentes son privadas; no use datos institucionales reales en el piloto.
 
+## Tres centros y una memoria compartida
+
+La computación centrada en las personas no reside en un solo cerebro, procesador o repositorio. Las personas aportan experiencia y criterio. La IA aporta capacidad de cálculo para comparar opciones, examinar pruebas y plantear objeciones. GitHub conserva un registro compartido y versionado de cómo se relacionan las aportaciones y decisiones. El registro no piensa por sí solo; permite reconstruir, cuestionar y mejorar una decisión.
+
+- **Centro de Luz:** ¿Qué podemos construir o cambiar para ayudar a las personas?
+- **Centro de Sombra:** ¿Qué estamos pasando por alto? ¿Quién podría sufrir daños y qué pruebas cambiarían nuestra opinión?
+- **Centro Humano:** ¿Quién se beneficia de verdad? Las personas afectadas tienen voz y la responsabilidad sigue siendo humana.
+
+Cambian el libro y quienes lo leen. Las experiencias nuevas transforman el registro y desarrollan el criterio de los participantes. Una IA puede usar el registro actualizado sin reentrenarse automáticamente. La prueba es si alguien nuevo entiende el porqué y si una persona puede tomar la próxima decisión comparable con mayor autonomía.
+
+**[Lee el libro Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/)**
+
 ## Investigación y colaboración
 
 **[RetinexTapetum](https://github.com/human-centered-computing/tapetum-framework)** · **[Tapetum Sentinel](https://github.com/human-centered-computing/tapetum-sentinel)** · **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** · **[Politics5](https://politics5.org)**

@@ -41,6 +41,18 @@ Mirov dipirse, zîrekiya çêkirî delîlan pêşkêş dike. NextHumanAI di kar�
 
 NextConfig sazkirina saziyê, NextDesign rûyê hevpar û NextMonitor rewşa xizmetan nîşan dide. Sazkirina NextID li Mac hate ceribandin. Sazkirina Windows ji destpêkê heta dawiyê, sazkirina modulan ji panelê û nûkirina otomatîk hîn nehatine piştrastkirin. Hin çavkanî taybet in; daneyên rastîn ên saziyê di ceribandinê de bi kar neynin.
 
+## Sê navend û bîreke hevpar
+
+Bilişîma navend-însan ne tenê di mejiyekî, pêvajokerekî an depoyekê de ye. Mirov tecrûbe û nirxandina xwe tînin. Zîrekiya çêkirî hêza hesabkirinê bi kar tîne da ku vebijarkan bide ber hev, delîlan binirxîne û îtirazan nîşan bide. GitHub tomara guhertoyên girêdana beşdariyan û biryaran diparêze. Tomar bi xwe nafikire; kesên din dikarin şopa biryarê bibînin û wê venirxînin.
+
+- **Navenda Ronahiyê:** Em çi dikarin biguherînin ku feyde bide mirovan?
+- **Navenda Tariyê:** Me çi nedît? Kî dikare zirar bibîne? Kîjan delîl fikra me diguherîne?
+- **Navenda Mirov:** Guhertin ji bo kê bi rastî bikêr e? Yên ku bandor li wan dibe mafê gotinê hene; berpirsiyarî li ser mirovan dimîne.
+
+Pirtûk diguhere û xwendevan jî diguherin. Tomar bi tecrûbeyên nû diguhere û mirov hîn dibin. Zîrekiya çêkirî dikare tomara nû bixwîne bê ku model bi xwe ji nû ve were perwerdekirin. Pîvan ew e ku kesekî nû sedema biryarê fêm bike û biryara paşîn bi serxwebûneke zêdetir bide.
+
+**[Pirtûka Human-Centered Universe bixwîne](https://human-centered-computing.github.io/human-centered-universe/)**
+
 ## Lêkolîn û beşdarî
 
 **[RetinexTapetum](https://github.com/human-centered-computing/tapetum-framework)** · **[Tapetum Sentinel](https://github.com/human-centered-computing/tapetum-sentinel)** · **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** · **[Politics5](https://politics5.org)**

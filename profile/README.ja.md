@@ -41,6 +41,18 @@ Murat Delen が設立したオープンな研究開発コミュニティです�
 
 NextConfig は組織の設定、NextDesign は共通の画面、NextMonitor はサービスの稼働状態を扱います。NextID は Mac で新規インストールを検証しました。Windows の全体インストール、画面からのモジュールのインストール、自動更新は未検証です。非公開のソースもあるため、試行に実データを入力しないでください。
 
+## 三つの中心と共有の記憶
+
+人間中心コンピューティングは一つの脳、プロセッサー、リポジトリに宿るものではありません。人は経験と判断を持ち寄り、AIは計算能力で選択肢を比較し、根拠を検討して異論を示します。GitHubは貢献と意思決定がどうつながったかを、変更履歴とともに保存します。記録自体が考えるのではなく、他の人が判断をたどり、問い直し、改善できるのです。
+
+- **光の中心：** 人の役に立つために、何を作り、何を変えられるか。
+- **影の中心：** 何を見落としているか。誰が不利益を受けうるか。どのような証拠が考えを変えるか。
+- **人間の中心：** 本当に誰の役に立つか。影響を受ける人の声を聞き、決定の責任は人が負います。
+
+本も読者も変わります。新しい経験によって記録が変わり、人は判断力を育てます。AIが更新された記録を使うことは、モデルが自動で再学習することではありません。新たな参加者が判断の理由を理解し、人が次の類似した判断をより自立して下せるかが指標です。
+
+**[Human-Centered Universe の本を読む](https://human-centered-computing.github.io/human-centered-universe/)**
+
 ## 研究への参加
 
 **[RetinexTapetum](https://github.com/human-centered-computing/tapetum-framework)** · **[Tapetum Sentinel](https://github.com/human-centered-computing/tapetum-sentinel)** · **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** · **[Politics5](https://politics5.org)**
