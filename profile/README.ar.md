@@ -51,6 +51,8 @@
 
 يتغيّر الكتاب ويتغيّر قرّاؤه أيضًا. مع الخبرات الجديدة يتبدّل السجل ويتطور حكم المشاركين. يمكن للذكاء الاصطناعي الاستفادة من السجل المحدّث من دون إعادة تدريب تلقائية. والاختبار هو أن يفهم القادم الجديد أسباب القرار، وأن يصبح الإنسان أقدر على اتخاذ القرار التالي باستقلالية.
 
+**[اقرأ كتاب Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/)**
+
 ## البحث والمساهمة
 
 **[RetinexTapetum](https://github.com/human-centered-computing/tapetum-framework)** · **[Tapetum Sentinel](https://github.com/human-centered-computing/tapetum-sentinel)** · **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** · **[Politics5](https://politics5.org)**

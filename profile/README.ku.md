@@ -51,6 +51,8 @@ Bilişîma navend-însan ne tenê di mejiyekî, pêvajokerekî an depoyekê de y
 
 Pirtûk diguhere û xwendevan jî diguherin. Tomar bi tecrûbeyên nû diguhere û mirov hîn dibin. Zîrekiya çêkirî dikare tomara nû bixwîne bê ku model bi xwe ji nû ve were perwerdekirin. Pîvan ew e ku kesekî nû sedema biryarê fêm bike û biryara paşîn bi serxwebûneke zêdetir bide.
 
+**[Pirtûka Human-Centered Universe bixwîne](https://human-centered-computing.github.io/human-centered-universe/)**
+
 ## Lêkolîn û beşdarî
 
 **[RetinexTapetum](https://github.com/human-centered-computing/tapetum-framework)** · **[Tapetum Sentinel](https://github.com/human-centered-computing/tapetum-sentinel)** · **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** · **[Politics5](https://politics5.org)**

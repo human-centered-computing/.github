@@ -51,6 +51,8 @@ La computación centrada en las personas no reside en un solo cerebro, procesado
 
 Cambian el libro y quienes lo leen. Las experiencias nuevas transforman el registro y desarrollan el criterio de los participantes. Una IA puede usar el registro actualizado sin reentrenarse automáticamente. La prueba es si alguien nuevo entiende el porqué y si una persona puede tomar la próxima decisión comparable con mayor autonomía.
 
+**[Lee el libro Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/)**
+
 ## Investigación y colaboración
 
 **[RetinexTapetum](https://github.com/human-centered-computing/tapetum-framework)** · **[Tapetum Sentinel](https://github.com/human-centered-computing/tapetum-sentinel)** · **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** · **[Politics5](https://politics5.org)**

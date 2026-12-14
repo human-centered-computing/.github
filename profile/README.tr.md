@@ -51,6 +51,8 @@ NextConfig kurum kurulumunu tutar. NextDesign ortak arayüzdür; NextMonitor ser
 
 Hem kitap değişir hem okuyanlar. Yeni katılanlar bizim görmediğimiz deneyimleri ve itirazları getirir. Fikir gözden geçirildikçe kayıt, çalışma ilerledikçe insanların yargısı değişir. Yapay zekâ güncellenen kaydı kullanabilir; bu, temel modelin kendiliğinden yeniden eğitildiği anlamına gelmez. Ölçümüz şu: Yeni gelen biri neden o karara vardığımızı anlayabiliyor mu? Bir insan sonraki benzer kararı daha bağımsız verebiliyor mu?
 
+**[Human-Centered Universe kitabını oku](https://human-centered-computing.github.io/human-centered-universe/)**
+
 ## Araştır ve katkı ver
 
 **[RetinexTapetum](https://github.com/human-centered-computing/tapetum-framework)** · **[Tapetum Sentinel](https://github.com/human-centered-computing/tapetum-sentinel)** · **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** · **[Politics5](https://politics5.org)**

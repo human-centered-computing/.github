@@ -51,6 +51,8 @@ NextConfig 保存机构设置，NextDesign 提供共享界面，NextMonitor 显�
 
 书在变，读者也在变。新的经验改变共同记录，人们也在参与中提升判断力。人工智能可以使用更新后的记录，但这不等于底层模型自动重新训练。实际检验是：新人能否理解作出决定的原因，人能否更独立地作出下一次类似的决定。
 
+**[阅读《Human-Centered Universe》](https://human-centered-computing.github.io/human-centered-universe/)**
+
 ## 研究和参与
 
 **[RetinexTapetum](https://github.com/human-centered-computing/tapetum-framework)** · **[Tapetum Sentinel](https://github.com/human-centered-computing/tapetum-sentinel)** · **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** · **[Politics5](https://politics5.org)**

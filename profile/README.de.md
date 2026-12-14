@@ -51,6 +51,8 @@ Menschenzentrierte Informatik steckt nicht in einem einzigen Gehirn, Prozessor o
 
 Das Buch und seine Leser verändern sich. Der gemeinsame Stand wandelt sich mit neuen Erfahrungen; Menschen schärfen ihr Urteil. Eine KI kann den aktualisierten Stand nutzen, ohne automatisch neu trainiert zu werden. Der Test: Kann jemand neu verstehen, warum eine Entscheidung fiel, und die nächste vergleichbare Entscheidung selbstständiger treffen?
 
+**[Das Buch Human-Centered Universe lesen](https://human-centered-computing.github.io/human-centered-universe/)**
+
 ## Forschung und Mitarbeit
 
 **[RetinexTapetum](https://github.com/human-centered-computing/tapetum-framework)** · **[Tapetum Sentinel](https://github.com/human-centered-computing/tapetum-sentinel)** · **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** · **[Politics5](https://politics5.org)**

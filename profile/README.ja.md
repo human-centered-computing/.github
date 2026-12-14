@@ -51,6 +51,8 @@ NextConfig は組織の設定、NextDesign は共通の画面、NextMonitor は�
 
 本も読者も変わります。新しい経験によって記録が変わり、人は判断力を育てます。AIが更新された記録を使うことは、モデルが自動で再学習することではありません。新たな参加者が判断の理由を理解し、人が次の類似した判断をより自立して下せるかが指標です。
 
+**[Human-Centered Universe の本を読む](https://human-centered-computing.github.io/human-centered-universe/)**
+
 ## 研究への参加
 
 **[RetinexTapetum](https://github.com/human-centered-computing/tapetum-framework)** · **[Tapetum Sentinel](https://github.com/human-centered-computing/tapetum-sentinel)** · **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** · **[Politics5](https://politics5.org)**

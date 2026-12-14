@@ -51,6 +51,8 @@ Human-Centered Computing does not live in a single brain, processor or repositor
 
 The book changes, and so do its readers. New contributors bring experiences and objections we did not have. The record changes when an idea is revised; people develop judgment through the work; an AI can use the revised record without automatically retraining its underlying model. A practical test is whether a new contributor can recover why a decision was made, and whether a person can make the next comparable decision more independently.
 
+**[Read the Human-Centered Universe book](https://human-centered-computing.github.io/human-centered-universe/)**
+
 ## Research and contribution
 
 **[RetinexTapetum](https://github.com/human-centered-computing/tapetum-framework)** · **[Tapetum Sentinel](https://github.com/human-centered-computing/tapetum-sentinel)** · **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** · **[Politics5](https://politics5.org)**
