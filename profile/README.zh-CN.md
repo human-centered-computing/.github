@@ -6,7 +6,7 @@
 
 ![Human-Centered Computing 社区围坐工作台，图纸上绘有 NextLife](assets/hcc-cover-zh-CN.webp)
 
-**[NextLife](https://github.com/human-centered-computing/nextlife)** · **[NextLife Setup](https://human-centered-computing.github.io/NextSetup/)** · Windows, macOS, Linux
+**[NextLife](https://github.com/human-centered-computing/nextlife)** · **[NextLife Setup](https://human-centered-computing.github.io/NextSetup/)** · Windows, macOS, Linux · **[Hugging Face](https://huggingface.co/human-centered-computing)**
 
 **开放研究与技术，以人为本的转型。**
 

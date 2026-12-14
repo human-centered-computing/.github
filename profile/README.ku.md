@@ -6,7 +6,7 @@
 
 ![Civaka Human-Centered Computing li dora maseya xebatê û NextLife li ser nexşeyê](assets/hcc-cover-ku.webp)
 
-**[NextLife](https://github.com/human-centered-computing/nextlife)** · **[NextLife Setup](https://human-centered-computing.github.io/NextSetup/)** · Windows, macOS, Linux
+**[NextLife](https://github.com/human-centered-computing/nextlife)** · **[NextLife Setup](https://human-centered-computing.github.io/NextSetup/)** · Windows, macOS, Linux · **[Hugging Face](https://huggingface.co/human-centered-computing)**
 
 **Lêkolîn û teknolojiya vekirî. Veguherîna mirov-navendî.**
 
